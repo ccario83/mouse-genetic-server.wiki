@@ -8,7 +8,7 @@ Berndt EMMA, lib/EMMA/BerndtEmma.py, is a python wrapper script that takes care 
 3) Runs EMMA algorithms  
 4) Parses Results  
   
-It is run in Rails from the UWF Worker. More thorough documentation can be found in the BerndtEMMA [prezi](prezis.md).
+It is run in Rails from the UWF Worker. More thorough documentation can be found in the BerndtEMMA [prezi](prezis).
   
 ---
 ## Managing Genotype files ##
@@ -164,4 +164,4 @@ end
   
 ---
 ## Parsing the Results ##
-Once the EMMA job has finished, PAFEX will convert the results into a common format and reduce dimensionality if necessary (ie. the 65M SNP set). The results are also optionally compressed. See the documentation on [BerndtEmma parsers](Doc_emma_parsers.md) for more information.
+Once the EMMA job has finished, PAFEX will convert the results into a common format and reduce dimensionality if necessary (ie. the 65M SNP set). The results are also optionally compressed. See the documentation on [BerndtEmma parsers](Doc_emma_parsers) for more information.
