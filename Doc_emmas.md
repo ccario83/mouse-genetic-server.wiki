@@ -14,7 +14,7 @@ The BerndtEmma.py python script is a wrapper that interfaces with these 3 algori
 3) Run the algorithms.  
 4) Parse their output files.  
 
-The actual implementation of these algorithms is beyond the scope of the documentation and is better left to their creators. The BerndtEmma [prezis.md](prezi) goes into more detail.
+The actual implementation of these algorithms is beyond the scope of the documentation and is better left to their creators. The BerndtEmma [prezis](prezi) goes into more detail.
 
 # More information about these algorithms #
   
