@@ -253,8 +253,8 @@ for snp in SNPs:
 ## The Phenotype Database ##
 
 1) **ERD** [Click Here](phenotypes.png) to see the Entity Relationship Diagram describing relationships between the phenotype tables.  
-2) **Design** The table design is described [here](Doc_mysql_pheno_design.md)  
-3) **Structure** The table structure is described [here](Doc_mysql_pheno_structure.md)  
+2) **Design** The table design is described [here](Doc_mysql_pheno_design)  
+3) **Structure** The table structure is described [here](Doc_mysql_pheno_structure)  
 4) **Relationship** -- These tables are accessed by a few phenotype controller actions that use Ruby ActiveRecord models.
 
 
@@ -525,4 +525,4 @@ Ensembl's mus_musculus tables are used to obtain SNP consequence and gene name a
 
 ---
 ## Ruby on Rails Databases ##
-Please refer to the [Models](Doc_ror_models.md) page for information on these.
+Please refer to the [Models](Doc_ror_models) page for information on these.
