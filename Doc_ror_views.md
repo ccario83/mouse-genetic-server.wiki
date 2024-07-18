@@ -27,4 +27,4 @@ Another quirk of this website is that a lot of the AJAX forms are rendered with 
 
 ---
 ## Prezi
-Please see more detailed information in the [Social Site Prezi](prezis.md).
+Please see more detailed information in the [Social Site Prezi](prezis).
