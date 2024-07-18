@@ -12,7 +12,7 @@ This script, lib/Circos/circos_generator.py, is used to perform the following ta
 ---
 ## Starting the Circos Generator ##
   
-The circos_generator.py script is called by the UWF or circos [Workers](Doc_sidekiq.md) using just a couple lines of code:  
+The circos_generator.py script is called by the UWF or circos [Workers](Doc_sidekiq) using just a couple lines of code:  
 ```
 #!ruby
         # Run the Circos Generator Script
@@ -21,7 +21,7 @@ The circos_generator.py script is called by the UWF or circos [Workers](Doc_side
 ```
   
   
-__CIRCOS_PATH__ is defined in the Ruby on Rails [config/initializers/paths.rb](Doc_ror.md) file, which points to lib/Circos. __location__ is the directory to place the plot data files. At this point the circos_generator.py configuration file has been generated and is located in this directory. The Circos generator knows to look for it there, and to find the database config file in the __lib/Circos__ directory.
+__CIRCOS_PATH__ is defined in the Ruby on Rails [config/initializers/paths.rb](Doc_ror) file, which points to lib/Circos. __location__ is the directory to place the plot data files. At this point the circos_generator.py configuration file has been generated and is located in this directory. The Circos generator knows to look for it there, and to find the database config file in the __lib/Circos__ directory.
   
 
 ---
@@ -101,7 +101,7 @@ mus_var_db  = mus_musculus_variation_67_37
 ---
 ## Circos Sub Tracks ##
  
-See [documentation](Doc_circos_tracks.md) 
+See [documentation](Doc_circos_tracks) 
 
 ---
 ## Calling Circos ##
@@ -119,7 +119,7 @@ The __--conf__ flag is the location of the newly generated circos config file, a
 ---
 ## circos_image_mapper ##
   
-The lib/Circos/circos_image_mapper.py script is designed to divide a Circos plot in to 20 equal segments so that each can be clicked on to generate a zoomed-in image of that region. This is accomplished by adding SVG code directly into a newly generated Circos SVG image. The script inserts SVG code for these wedge shaped transparent image maps and connect them to an __onClick__ function which will send the corresponding region's ```image_tag``` to a javascript function defined in app/assets/javascripts/interactive_circos_plot.js. The ```image_tag``` consists of a chromosome, start position, and stop position values separated by an underscore, which defines the region below the corresponding segment. Details can be found in the Circos [prezi](prezis.md). 
+The lib/Circos/circos_image_mapper.py script is designed to divide a Circos plot in to 20 equal segments so that each can be clicked on to generate a zoomed-in image of that region. This is accomplished by adding SVG code directly into a newly generated Circos SVG image. The script inserts SVG code for these wedge shaped transparent image maps and connect them to an __onClick__ function which will send the corresponding region's ```image_tag``` to a javascript function defined in app/assets/javascripts/interactive_circos_plot.js. The ```image_tag``` consists of a chromosome, start position, and stop position values separated by an underscore, which defines the region below the corresponding segment. Details can be found in the Circos [prezi](prezis). 
   
 In the case of the full genome Circos plot, the image mapper knows to make the segments unequal in size, and uses sizes corresponding to the number of base pairs on each chromosome instead. 
   
