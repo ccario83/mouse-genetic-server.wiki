@@ -11,7 +11,7 @@ This is the documentation for the Berndt Lab's Ruby on Rails Website! The docume
   
 
 ## Getting Started ##
-* [A conceptual description](workflow.md) explains the purpose of the site, shows a general workflow, and touches on the four major components of the site.  
+* [A conceptual description](workflow) explains the purpose of the site, shows a general workflow, and touches on the four major components of the site.  
 * [The software stack](Doc_main.md) describes the various frameworks, wrappers, and scripts used to run the site and how they interact with each other.  
 * [A index](map.wiki) of pages in this wiki can be used to quickly navigate to pertinent information.  
   
